@@ -1,4 +1,3 @@
-## Creating a Postgres instance with Cloud SQL
   1. Once you have created a project, make sure you are working in your project
      folder by checking the top toolbar.
   2. Open the navigation menu by clicking on the icon in the top left corner
