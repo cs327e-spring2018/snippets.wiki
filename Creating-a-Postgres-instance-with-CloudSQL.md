@@ -17,3 +17,4 @@
      ![Creating Postgres Instance 2](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Creating%20Postgres%20Instance/CreatingPostgresInstance3.PNG)
   8. You can select the region as **us-central1** and the zone as **Any**. Then
      click **Create**. The instance will take a few minutes to set up.
+  9. [Configure Postgres instance in Cloud SQL](https://github.com/cs327e-spring2018/snippets/wiki/Configuring-Postgres-instance-in-Cloud-SQL)
