@@ -1,4 +1,4 @@
-## Connecting to remote Postgres instance on GCP from psql
+## Connecting to remote Postgres instance on Cloud SQL from psql
 
   1. Open **Commmand Prompt** on Windows or **Terminal** on OSX.
   2. Type in the following:
