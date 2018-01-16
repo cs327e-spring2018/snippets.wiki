@@ -1,5 +1,3 @@
-## Configuring Postgres Instance in Cloud SQL
-
   1. After installing the psql client on your computer and creating a Postgres 
      instance on Google Cloud Platform (GCP), record the IPv4 address of the 
      remote Postgres Instance. This is listed under IP address in the overview
