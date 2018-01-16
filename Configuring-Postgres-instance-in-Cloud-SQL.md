@@ -9,7 +9,7 @@
   3. On the overview page of CloudSQL, click on the instance you created.
   4. Click on the **Authorizations** Tab and then click on **Add Network**.
   5. You can enter the name of the IP address you are going to authorize for
-     for access to this instance. In our current case, you are whitelisting the
+     access to this instance. In our current case, you are whitelisting the
      IP address of your current machine, so you can name it 'Personal Machine'.
      
      ![Configuring Postgres Instance 1](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Configuring%20Postgres%20Instance/ConfiguringPostgresInstance2.PNG)
