@@ -6,7 +6,7 @@
      ![Creating Postgres Instance 1](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Creating%20Postgres%20Instance/CreatingPostgresInstance1.JPG)
   3. Now select the **SQL** option.
   4. On selecting **SQL**, click on **Create Instance**.
-  5. Select **PostgreSQL**.
+  5. Select **PostgreSQL**. Click **Next**.
      
      ![Creating Postgres Instance 2](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Creating%20Postgres%20Instance/CreatingPostgresInstance2.PNG)
   6. Enter a name for the Postgres Instance.
