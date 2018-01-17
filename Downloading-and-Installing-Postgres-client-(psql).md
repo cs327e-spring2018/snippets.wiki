@@ -1,3 +1,4 @@
+## Downloading and Installing PostgreSQL on Windows and OSX
 1. Navigate to:
    https://www.enterprisedb.com/downloads/postgres-postgresql-downloads.
 
@@ -27,3 +28,31 @@
 9. Setup for PostgreSQL is now ready. Click **Next** to install PostgreSQL.
 
 10. Click **Finish**.
+
+## Accessing psql
+The installation of PostgreSQL also installs a command line interface called
+**SQL Shell (psql)**. By using the search tool of your OS and searching for
+**SQL Shell (psql)** you can access this command line interface. Click to open
+the command line.
+
+1. When `Server [localhost]:` is displayed, press Enter.
+
+2. After `Database [postgres]:` is displayed press Enter.
+
+3. Press Enter when `Port [5432]:` is displayed.
+
+4. Press Enter when `Username [postgres]:` is displayed.
+
+5. When prompted for the password, enter the password selected by you during
+   installation.
+
+6. Now the following should be displayed:
+```
+psql (9.6.6)
+Type "help" for help.
+
+postgres=#
+```
+   **Windows users may get a warning, which can be ignored.**
+
+7. Here you may enter SQL commands for carrying out various operations.
