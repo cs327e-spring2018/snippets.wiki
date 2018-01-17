@@ -6,9 +6,9 @@
    Cloud Platform) and then select your OS (Windows x86-32 or Windows x86-64
    or Mac OS X).
    To check if your computer has a 32 bit or 64 bit processor on Windows:
-     i.   Press Windows + I
-     ii.  Click on System > About
-     iii. Your processor type will be listed under System Type
+     1.  Press Windows + I
+     2.  Click on System > About
+     3.  Your processor type will be listed under System Type
 
 3. Install the downloaded package by following the steps in the installer.
 
