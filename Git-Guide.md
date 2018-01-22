@@ -51,3 +51,6 @@ You will see the an output similar as below:
 5. Search for the commit you want the commit ID for and copy it by clicking on the following button:
 
 ![ACP 5](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Git%20Guide/Adding%20Commiting%20Pushing/ACP5.png)
+
+# Pulling from GitHub
+The `git pull` command is used to update the changed that may have taken place in your remote repository in GitHub, to you local repository. To pull your repository, navigate to you repository on your computer and simply type `git pull`.
