@@ -11,7 +11,9 @@ cd C:/Users/'Prithvi Chowhan'/Desktop/'School Work'/'CS 327E'
 # Cloning GitHub Repo
 1. Once you have navigated to your desired directory, open the main page of the repository you want to clone on GitHub.
 2. On the right hand side, click on **Clone or download**. Copy the cloning link from the dialog box.
+
 ![Cloning 1](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Git%20Guide/Cloning/Cloning1.PNG)
+
 3. In Git, type the following command and press **Enter**:
 ```
 git clone [CLONE LINK]
@@ -20,7 +22,7 @@ git clone [CLONE LINK]
 
 ![Cloning 1](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Git%20Guide/Cloning/Cloning2.PNG)
 
-# Adding and committing and pushing to GitHub
+# Adding, committing and pushing to GitHub
 1. Once you have saved the file in your repository folder on your computer, you first need to use the `git add` command to stage the file for committing. Please make sure you have saved the file to you local repository. You can add the file using the following command:
 ```
 git add [FILENAME]
@@ -28,6 +30,7 @@ git add [FILENAME]
 **Replace [FILENAME] with the file you want to add.**
 
 ![ACP 1](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Git%20Guide/Adding%20Commiting%20Pushing/ACP1.PNG)
+
 2. Next step is to commit the changes. You can use the following command to commit:
 ```
 git commit -m "[COMMIT DESCRIPTION]"
@@ -44,11 +47,11 @@ You will see the an output similar as below:
 
 ![ACP 3](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Git%20Guide/Adding%20Commiting%20Pushing/ACP3.PNG)
 
-4. To locate the commit ID, navigate to main page of the repository on GitHub and click on **n commits**.
+4. To locate the commit ID, navigate to main page of the repository on GitHub and click on the following option:
 
 ![ACP 4](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Git%20Guide/Adding%20Commiting%20Pushing/ACP4.png)
 
-5. Search for the commit you want the commit ID for and copy it by clicking on the following button:
+5. Search for the commit you want the ID for and copy it by clicking on the following button:
 
 ![ACP 5](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Git%20Guide/Adding%20Commiting%20Pushing/ACP5.png)
 
