@@ -39,7 +39,7 @@ git commit -m "[COMMIT DESCRIPTION]"
 
 ![ACP 2](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Git%20Guide/Adding%20Commiting%20Pushing/ACP2.PNG)
 
-3. Now to push your commits to the repository, you can used the following command:
+3. Use the following command to push your commits to the remote repository:
 ```
 git push
 ```
@@ -56,4 +56,4 @@ You will see the an output similar as below:
 ![ACP 5](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Git%20Guide/Adding%20Commiting%20Pushing/ACP5.png)
 
 # Pulling from GitHub
-The `git pull` command is used to update the changed that may have taken place in your remote repository in GitHub, to you local repository. To pull your repository, navigate to you repository on your computer and simply type `git pull`.
+The `git pull` command is used to update the changed that may have taken place in your remote repository on GitHub, to your local repository. To pull your repository, navigate to your repository on your computer and simply type `git pull`.
