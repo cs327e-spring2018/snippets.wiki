@@ -45,7 +45,9 @@ You will see the an output similar as below:
 ![ACP 3](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Git%20Guide/Adding%20Commiting%20Pushing/ACP3.PNG)
 
 4. To locate the commit ID, navigate to main page of the repository on GitHub and click on **n commits**.
+
 ![ACP 4](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Git%20Guide/Adding%20Commiting%20Pushing/ACP4.PNG)
 
 5. Search for the commit you want the commit ID for and copy it by clicking on the following button:
+
 ![ACP 5](https://github.com/cs327e-spring2018/snippets/blob/master/Screenshots/Git%20Guide/Adding%20Commiting%20Pushing/ACP5.PNG)
