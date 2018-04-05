@@ -1,4 +1,4 @@
-This guide lists the steps for installing and configuring Dataflow using CloudShell
+This is a guide for how to install and configure Dataflow for Milestone 3 of the Final Project. 
 
 From your GCP console:
 
@@ -32,19 +32,15 @@ From your GCP console:
    * run: `sudo pip install google-cloud-dataflow`
 
 6. test your setup by running 2 wordcount jobs:
-
   * run: `python -m apache_beam.examples.wordcount --output wordcount.out`
   * open wordcount.out and look at the contents
   * if this wordcount example produced any errors in stdout, stop and debug the problem. 
-
   * run second wordcount job:
-
    `python -m apache_beam.examples.wordcount \
    --project $PROJECT \
    --runner DataflowRunner \
    --staging_location $BUCKET/staging \
    --temp_location $BUCKET/temp \
    --output $BUCKET/results/output` 
-   
   * open your Dataflow console, find the job, and examine the output.
   * if you were able to run both Wordcount jobs without errors, you have completed the setup. 
