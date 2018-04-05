@@ -42,4 +42,4 @@ From your GCP console:
      `--temp_location $BUCKET/temp \`<br/>
      `--output $BUCKET/results/output`<br/> 
    * open your Dataflow console, find the job, and examine the output.
-   * if you ran both Wordcount jobs successfully, your setup is complete. 
+   * if both Wordcount jobs ran successfully, your setup is complete. 
