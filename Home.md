@@ -3,3 +3,4 @@
 3. [Configuring Postgres instance in Cloud SQL](https://github.com/cs327e-spring2018/snippets/wiki/Configuring-Postgres-instance-in-Cloud-SQL)
 4. [Connecting to remote Postgres instance on Cloud SQL from psql](https://github.com/cs327e-spring2018/snippets/wiki/Connecting-to-remote-Postgres-instance-on-Cloud-SQL-from-psql)
 5. [Git guide](https://github.com/cs327e-spring2018/snippets/wiki/Git-Guide)
+6. [Dataflow Setup Guide](https://github.com/cs327e-spring2018/snippets/wiki/Dataflow-Setup-Guide)
