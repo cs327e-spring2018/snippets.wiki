@@ -22,9 +22,8 @@ From your GCP console:
      `GOOGLE_APPLICATION_CREDENTIALS=$BUCKET/robot.json`<br/>
 
      Note:<br/>
-     <project name> = the name of your Google Cloud project<br/>
-     <bucket name> = the name of your bucket<br/>
-    
+     `<project name>` = the name of your Google Cloud project<br/>
+     `<bucket name>` = the name of your bucket<br/>
    * save and close the file
    * run: `source config`
 
