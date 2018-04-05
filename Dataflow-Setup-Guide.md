@@ -31,16 +31,16 @@ From your GCP console:
 5. install the apache beam and dataflow libraries
    * run: `sudo pip install google-cloud-dataflow`
 
-6. test your setup by running 2 wordcount jobs:
-  * run: `python -m apache_beam.examples.wordcount --output wordcount.out`
-  * open wordcount.out and look at the contents
-  * if this wordcount example produced any errors in stdout, stop and debug the problem. 
-  * run second wordcount job:
-   `python -m apache_beam.examples.wordcount \
-   --project $PROJECT \
-   --runner DataflowRunner \
-   --staging_location $BUCKET/staging \
-   --temp_location $BUCKET/temp \
-   --output $BUCKET/results/output` 
-  * open your Dataflow console, find the job, and examine the output.
-  * if you were able to run both Wordcount jobs without errors, you have completed the setup. 
+6. test your setup by running the Wordcount examples
+   * run: `python -m apache_beam.examples.wordcount --output wordcount.out`
+   * open wordcount.out and look at the contents
+   * if this first wordcount example produced any errors in stdout, stop and debug the problem. 
+   * run the second wordcount example:
+    `python -m apache_beam.examples.wordcount \
+     --project $PROJECT \
+     --runner DataflowRunner \
+     --staging_location $BUCKET/staging \
+     --temp_location $BUCKET/temp \
+     --output $BUCKET/results/output` 
+   * open your Dataflow console, find the job, and examine the output.
+   * if you ran both Wordcount jobs successfully, your setup is complete. 
