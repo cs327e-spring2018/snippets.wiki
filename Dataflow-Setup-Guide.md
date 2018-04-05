@@ -16,7 +16,7 @@ From your GCP console:
    * create these folders in your bucket: staging, temp, output
 
 4. open CloudShell (click on top-right-hand menu option called Active Google CloudShell)
-   * create a new file named config with the following 3 lines:
+   * create a new file named config with the following 3 lines:<br/>
      `PROJECT=<project name>`<br/>
      `BUCKET=gs://<bucket name>`<br/>
      `GOOGLE_APPLICATION_CREDENTIALS=$BUCKET/robot.json`<br/>
@@ -35,12 +35,12 @@ From your GCP console:
    * run: `python -m apache_beam.examples.wordcount --output wordcount.out`
    * open wordcount.out and look at the contents
    * if this first wordcount example produced any errors in stdout, stop and debug the problem. 
-   * run the second wordcount example:
-    `python -m apache_beam.examples.wordcount \
-     --project $PROJECT \
-     --runner DataflowRunner \
-     --staging_location $BUCKET/staging \
-     --temp_location $BUCKET/temp \
-     --output $BUCKET/results/output` 
+   * run the second wordcount example:<br/>
+    `python -m apache_beam.examples.wordcount \`<br/>
+     `--project $PROJECT \`<br/>
+     `--runner DataflowRunner \`<br/>
+     `--staging_location $BUCKET/staging \`<br/>
+     `--temp_location $BUCKET/temp \`<br/>
+     `--output $BUCKET/results/output`<br/> 
    * open your Dataflow console, find the job, and examine the output.
    * if you ran both Wordcount jobs successfully, your setup is complete. 
