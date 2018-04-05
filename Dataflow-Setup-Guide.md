@@ -1,4 +1,4 @@
-This is a guide for how to install and configure Dataflow for Milestone 3 of the Final Project. 
+This guide is for installing and configuring Dataflow for Milestone 3 of the Final Project. 
 
 From your GCP console:
 
@@ -17,13 +17,13 @@ From your GCP console:
 
 4. open CloudShell (click on top-right-hand menu option called Active Google CloudShell)
    * create a new file named config with the following 3 lines:
-     `PROJECT=<project name>
-     BUCKET=gs://<bucket name>
-     GOOGLE_APPLICATION_CREDENTIALS=$BUCKET/robot.json`
+     `PROJECT=<project name><br/>
+     BUCKET=gs://<bucket name><br/>
+     GOOGLE_APPLICATION_CREDENTIALS=$BUCKET/robot.json`<br/>
 
-     Note:
-     <project name> = the name of your Google Cloud project
-     <bucket name> = the name of your bucket
+     Note:<br/>
+     <project name> = the name of your Google Cloud project<br/>
+     <bucket name> = the name of your bucket<br/>
     
    * save and close the file
    * run: `source config`
