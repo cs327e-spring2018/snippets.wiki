@@ -17,9 +17,9 @@ From your GCP console:
 
 4. open CloudShell (click on top-right-hand menu option called Active Google CloudShell)
    * create a new file named config with the following 3 lines:
-     `PROJECT=<project name><br/>
-     BUCKET=gs://<bucket name><br/>
-     GOOGLE_APPLICATION_CREDENTIALS=$BUCKET/robot.json`<br/>
+     `PROJECT=<project name>`<br/>
+     `BUCKET=gs://<bucket name>`<br/>
+     `GOOGLE_APPLICATION_CREDENTIALS=$BUCKET/robot.json`<br/>
 
      Note:<br/>
      <project name> = the name of your Google Cloud project<br/>
