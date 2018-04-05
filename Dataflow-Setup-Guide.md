@@ -5,46 +5,46 @@ From your GCP console:
 1. enable the Dataflow API (APIs & Services -> Dataflow -> Enable Dataflow API)
 
 2. create new service account (IAM & admin -> Service accounts -> Create Service Account)
-   - service account name: robot
-   - role: Project Owner
-   - check furnish a private key with key type = JSON
-   - download robot.json to your local machine
+   * service account name: robot
+   * role: Project Owner
+   * check furnish a private key with key type = JSON
+   * download robot.json to your local machine
 
 3. create a Cloud Storage bucket (Storage -> Browser -> Create Bucket)
-   - name: your group name with a unique suffix (bucket names must be unique across all regions)
-   - upload robot.json to your bucket 
-   - create these folders in your bucket: staging, temp, output
+   * name: your group name with a unique suffix (bucket names must be unique across all regions)
+   * upload robot.json to your bucket 
+   * create these folders in your bucket: staging, temp, output
 
 4. open CloudShell (click on top-right-hand menu option called Active Google CloudShell)
-   - create a new file named config with the following 3 lines:
-     PROJECT=<project name>
+   * create a new file named config with the following 3 lines:
+     `PROJECT=<project name>
      BUCKET=gs://<bucket name>
-     GOOGLE_APPLICATION_CREDENTIALS=$BUCKET/robot.json
+     GOOGLE_APPLICATION_CREDENTIALS=$BUCKET/robot.json`
 
      Note:
      <project name> = the name of your Google Cloud project
      <bucket name> = the name of your bucket
     
-   - save and close the file
-   - run: source config
+   * save and close the file
+   * run: `source config`
 
 5. install the apache beam and dataflow libraries
-   - run: sudo pip install google-cloud-dataflow
+   * run: `sudo pip install google-cloud-dataflow`
 
 6. test your setup by running 2 wordcount jobs:
 
-  - run: python -m apache_beam.examples.wordcount --output wordcount.out
-  - open wordcount.out and look at the contents
-  - if this wordcount example produced any errors in stdout, stop and debug the problem. 
+  * run: `python -m apache_beam.examples.wordcount --output wordcount.out`
+  * open wordcount.out and look at the contents
+  * if this wordcount example produced any errors in stdout, stop and debug the problem. 
 
-  - run second wordcount job:
+  * run second wordcount job:
 
-   python -m apache_beam.examples.wordcount \
+   `python -m apache_beam.examples.wordcount \
    --project $PROJECT \
    --runner DataflowRunner \
    --staging_location $BUCKET/staging \
    --temp_location $BUCKET/temp \
-   --output $BUCKET/results/output 
+   --output $BUCKET/results/output` 
    
-  - open your Dataflow console, find the job, and examine the output.
-  - if you were able to run both Wordcount jobs without errors, you have completed the setup. 
+  * open your Dataflow console, find the job, and examine the output.
+  * if you were able to run both Wordcount jobs without errors, you have completed the setup. 
