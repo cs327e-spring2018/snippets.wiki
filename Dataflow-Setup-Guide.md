@@ -2,20 +2,20 @@ This guide is for installing and configuring Dataflow for Milestone 3 of the Fin
 
 From your GCP console:
 
-1. enable the Dataflow API (APIs & Services -> Dataflow -> Enable Dataflow API)
+** 1. enable the Dataflow API (APIs & Services -> Dataflow -> Enable Dataflow API) **
 
-2. create new service account (IAM & admin -> Service accounts -> Create Service Account)
+** 2. create new service account (IAM & admin -> Service accounts -> Create Service Account) **
    * service account name: robot
    * role: Project Owner
    * check off furnish a private key with key type = JSON
    * download robot.json to your local machine
 
-3. create a Cloud Storage bucket (Storage -> Browser -> Create Bucket)
+** 3. create a Cloud Storage bucket (Storage -> Browser -> Create Bucket) **
    * name: your group name with a unique suffix (bucket names must be unique across all regions)
    * upload robot.json to your bucket 
    * create these folders in your bucket: staging, temp, output
 
-4. open Cloud Shell (click on top-right-hand menu option called Active Google Cloud Shell)
+** 4. open Cloud Shell from the top-right-menu (menu option called Active Google Cloud Shell) **
    * create a new file named config with the following 3 lines:<br/>
      `PROJECT=<project name>`<br/>
      `BUCKET=gs://<bucket name>`<br/>
@@ -27,10 +27,10 @@ From your GCP console:
    * save and close the file
    * run: `source config`
 
-5. install the apache beam and dataflow libraries
+** 5. install the apache beam and dataflow libraries **
    * run: `sudo pip install google-cloud-dataflow`
 
-6. test your Dataflow setup by running the Wordcount examples
+** 6. test your Dataflow setup by running the Wordcount examples **
    * run the first wordcount example: `python -m apache_beam.examples.wordcount --output wordcount.out`
    * open wordcount.out and look at the contents
    * if the first wordcount example produced any errors in stdout, stop and debug. 
@@ -44,4 +44,4 @@ From your GCP console:
    * open your Dataflow console, find the job, and examine the output.
    * if both Wordcount jobs ran successfully, your Dataflow setup is complete. 
 
-# Very important: you'll need to re-run `sudo pip install google-cloud-dataflow` on each new Cloud Shell VM. The VM is ephemeral, the only thing that persists is your home directory. 
+**Very important:** you'll need to re-run `sudo pip install google-cloud-dataflow` on each new Cloud Shell VM. The VM is ephemeral, the only thing that persists is your home directory. 
