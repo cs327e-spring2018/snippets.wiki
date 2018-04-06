@@ -44,4 +44,4 @@ From your GCP console:
    * open your Dataflow console, find the job, and examine the output.
    * if both Wordcount jobs ran successfully, your Dataflow setup is complete. 
 
-#Very important: you'll need to re-run `sudo pip install google-cloud-dataflow` on each new Cloud Shell VM. The VM is ephemeral, the only thing that persists is your home directory. 
+# Very important: you'll need to re-run `sudo pip install google-cloud-dataflow` on each new Cloud Shell VM. The VM is ephemeral, the only thing that persists is your home directory. 
