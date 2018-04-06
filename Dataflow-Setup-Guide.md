@@ -30,10 +30,10 @@ From your GCP console:
 5. install the apache beam and dataflow libraries
    * run: `sudo pip install google-cloud-dataflow`
 
-6. test your setup by running the Wordcount examples
-   * run: `python -m apache_beam.examples.wordcount --output wordcount.out`
+6. test your Dataflow setup by running the Wordcount examples
+   * run the first wordcount example: `python -m apache_beam.examples.wordcount --output wordcount.out`
    * open wordcount.out and look at the contents
-   * if this first wordcount example produced any errors in stdout, stop and debug the problem. 
+   * if the first wordcount example produced any errors in stdout, stop and debug. 
    * run the second wordcount example:<br/>
     `python -m apache_beam.examples.wordcount \`<br/>
      `--project $PROJECT \`<br/>
@@ -42,4 +42,6 @@ From your GCP console:
      `--temp_location $BUCKET/temp \`<br/>
      `--output $BUCKET/results/output`<br/> 
    * open your Dataflow console, find the job, and examine the output.
-   * if both Wordcount jobs ran successfully, your setup is complete. 
+   * if both Wordcount jobs ran successfully, your Dataflow setup is complete. 
+
+#Very important: you'll need to re-run `sudo pip install google-cloud-dataflow` on each new Cloud Shell VM. The VM is ephemeral, the only thing that persists is your home directory. 
