@@ -7,7 +7,7 @@ From your GCP console:
 2. create new service account (IAM & admin -> Service accounts -> Create Service Account)
    * service account name: robot
    * role: Project Owner
-   * check furnish a private key with key type = JSON
+   * check off furnish a private key with key type = JSON
    * download robot.json to your local machine
 
 3. create a Cloud Storage bucket (Storage -> Browser -> Create Bucket)
@@ -15,7 +15,7 @@ From your GCP console:
    * upload robot.json to your bucket 
    * create these folders in your bucket: staging, temp, output
 
-4. open CloudShell (click on top-right-hand menu option called Active Google CloudShell)
+4. open Cloud Shell (click on top-right-hand menu option called Active Google Cloud Shell)
    * create a new file named config with the following 3 lines:<br/>
      `PROJECT=<project name>`<br/>
      `BUCKET=gs://<bucket name>`<br/>
