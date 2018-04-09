@@ -17,12 +17,12 @@ From your GCP console:
 
 **4. open Cloud Shell from the top-right-menu** (menu option called Active Google Cloud Shell) **
    * create a new file named config with the following 3 lines:<br/>
-     `PROJECT=<project name>`<br/>
+     `PROJECT=<project id>`<br/>
      `BUCKET=gs://<bucket name>`<br/>
      `GOOGLE_APPLICATION_CREDENTIALS=$BUCKET/robot.json`<br/>
 
      Note:<br/>
-     `<project name>` = the name of your Google Cloud project<br/>
+     `<project id>` = the ID of your Google Cloud project<br/>
      `<bucket name>` = the name of your bucket<br/>
    * save and close the file
    * run: `source config`
