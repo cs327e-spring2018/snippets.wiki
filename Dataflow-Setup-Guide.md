@@ -16,7 +16,7 @@ From your GCP console:
    * create these folders in your bucket: staging, temp, output
 
 **4. open Cloud Shell from the top-right-menu** (menu option called Active Google Cloud Shell) 
-   * create a new file named config with the following 3 lines:<br/>
+   * in your home directory, create a new file named config with the following 3 lines:<br/>
      `PROJECT=<project id>`<br/>
      `BUCKET=gs://<bucket name>`<br/>
      `GOOGLE_APPLICATION_CREDENTIALS=$BUCKET/robot.json`<br/>
@@ -24,8 +24,11 @@ From your GCP console:
      Note:<br/>
      `<project id>` = the ID of your Google Cloud project<br/>
      `<bucket name>` = the name of your bucket<br/>
-   * save and close the file
-   * run: `source config`
+   * save and close the file<br/>
+   * run: `source config` on the shell<br/>
+   * in your home directory, create another file named .bash_profile with the following line:<br/>
+     `source config`<br/>
+   * save and close the file<br/>
 
 **5. install the apache beam and dataflow libraries**
    * run: `sudo pip install google-cloud-dataflow`
