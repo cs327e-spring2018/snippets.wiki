@@ -11,11 +11,11 @@ From your GCP console:
    * download robot.json to your local machine
 
 **3. create a Cloud Storage bucket** (Storage -> Browser -> Create Bucket)
-   * name: your group name with a unique suffix (bucket names must be unique across all regions)
-   * upload robot.json to your bucket 
+   * name: team name with a unique suffix (bucket names must be unique across all regions)
+   * upload robot.json to your bucket (from previous step)
    * create these folders in your bucket: staging, temp, output
 
-**4. open Cloud Shell from the top-right-menu** (menu option called Active Google Cloud Shell) **
+**4. open Cloud Shell from the top-right-menu** (menu option called Active Google Cloud Shell) 
    * create a new file named config with the following 3 lines:<br/>
      `PROJECT=<project id>`<br/>
      `BUCKET=gs://<bucket name>`<br/>
