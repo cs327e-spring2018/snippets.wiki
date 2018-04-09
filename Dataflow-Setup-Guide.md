@@ -6,7 +6,7 @@ From your GCP console:
 
 **2. create new service account** (IAM & admin -> Service accounts -> Create Service Account)
    * service account name: robot
-   * role: Project Owner
+   * role: Project -> Owner
    * check off furnish a private key with key type = JSON
    * download robot.json to your local machine
 
