@@ -14,7 +14,7 @@ From your GCP console:
    * name: team name with a unique suffix (bucket names must be unique across all regions)
    * upload robot.json to your bucket (from previous step)
    * create these folders in your bucket: staging, temp, output, zillow
-   * download the zillow dataset without headers from this [link](https://storage.googleapis.com/utcs-spr2018-datasets/zillow/Zip_MedianRentalPrice_no_header.zip)
+   * download the zillow dataset without headers from this [link](https://storage.googleapis.com/utcs-spr2018-datasets/zillow/Zip_MedianRentalPrice_no_header.zip).
    * unzip the files and upload them to the zillow folder in your bucket. 
 
 **4. open Cloud Shell from the top-right-menu** (menu option called Active Google Cloud Shell) 
